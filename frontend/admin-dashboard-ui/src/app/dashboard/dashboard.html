@@ -1,0 +1,42 @@
+<button class="logout-btn" (click)="logout()">Logout</button>
+
+<div class="dashboard-container">
+  <h1 class="title">Admin Dashboard</h1>
+  <div class="stats">
+    <div class="stat-card">
+      <p class="stat-label">Total Users</p>
+      <h2>{{ totalUsers }}</h2>
+    </div>
+<div class="stat-card">
+      <p class="stat-label">Admins</p>
+      <h2>{{ adminCount }}</h2>
+    </div>
+
+    <div class="stat-card">
+      <p class="stat-label">Users</p>
+      <h2>{{ userCount }}</h2>
+    </div>
+  </div>
+  <div class="charts">
+    <div class="chart-card">
+      <h3>User Distribution</h3>
+      <canvas id="barChart"></canvas>
+    </div>
+
+    <div class="chart-card">
+      <h3>Admin vs Users</h3>
+      <canvas id="pieChart"></canvas>
+    </div>
+
+  <div class="chart-card">
+    <h3>Monthly Sales</h3>
+    <canvas id="salesLineChart"></canvas>
+  </div>
+
+  <div class="chart-card">
+    <h3>Revenue Breakdown</h3>
+    <canvas id="salesPieChart"></canvas>
+  </div>
+
+</div>
+
